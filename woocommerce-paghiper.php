@@ -255,7 +255,7 @@ class WC_Paghiper {
 		$active_plugins = get_option('active_plugins');
 		$multiple_instances = false;
 
-		$current_plugin_path = plugin_dir_path( __FILE__ ).'woocommerce-paghiper.php';
+		$current_plugin_path = __FILE__;
 		$other_plugins = ['woo-paghiper-pix.php', 'woocommerce-paghiper.php'];
 
 		// Assemble array of name, version, and whether plugin is active (boolean)
